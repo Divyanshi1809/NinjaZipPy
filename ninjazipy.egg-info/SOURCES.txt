@@ -1,0 +1,14 @@
+LICENSE
+MANIFEST.in
+README.md
+pyproject.toml
+ninjazipy/__init__.py
+ninjazipy/cli.py
+ninjazipy/core.py
+ninjazipy.egg-info/PKG-INFO
+ninjazipy.egg-info/SOURCES.txt
+ninjazipy.egg-info/dependency_links.txt
+ninjazipy.egg-info/entry_points.txt
+ninjazipy.egg-info/requires.txt
+ninjazipy.egg-info/top_level.txt
+tests/test_basic.py

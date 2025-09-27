@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: ninjazipy
+Version: 0.1.0
+Summary: NinjaZipPy - simple .7z zip/unzip utility
+Author-email: Your Name <your@email.com>
+License: MIT
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: py7zr>=0.20
+Dynamic: license-file

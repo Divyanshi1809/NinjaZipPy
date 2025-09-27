@@ -1,0 +1,2 @@
+[console_scripts]
+ninjazip = ninjazipy.cli:main
